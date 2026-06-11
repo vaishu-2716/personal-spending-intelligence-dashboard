@@ -1,0 +1,11 @@
+# Core data stack
+pandas>=2.0
+numpy>=1.24
+openpyxl>=3.1          # Excel read/write
+matplotlib>=3.7        # dashboard PNG
+
+# Optional: faster columnar storage for the clean dataset (Parquet)
+pyarrow>=12.0
+
+# Dev / testing
+pytest>=7.4

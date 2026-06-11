@@ -1,0 +1,541 @@
+date,month,month_name,weekday,day,is_weekend,merchant,category,direction,amount,signed_amount,is_subscription,is_discretionary,source,raw_description,ref_no
+2025-12-01,2025-12,Dec 2025,Monday,1,False,Zomato,Food & Dining,debit,143.24,-143.24,False,True,UPI,Zomato*Order,UPI100396
+2025-12-01,2025-12,Dec 2025,Monday,1,False,Nykaa,Shopping,debit,406.22,-406.22,False,True,UPI,nykaa@upi,UPI100231
+2025-12-01,2025-12,Dec 2025,Monday,1,False,Zomato,Food & Dining,debit,248.0,-248.0,False,True,UPI,UPI-ZOMATO-60638,UPI100126
+2025-12-01,2025-12,Dec 2025,Monday,1,False,Uber,Transport,debit,62.0,-62.0,False,False,UPI,UBER  RIDES,UPI100305
+2025-12-01,2025-12,Dec 2025,Monday,1,False,Cult.fit,Health & Fitness,debit,1299.0,-1299.0,True,False,UPI,cultfit@upi,UPI102530
+2025-12-01,2025-12,Dec 2025,Monday,1,False,Flipkart,Shopping,debit,1491.88,-1491.88,False,True,UPI,FLIPKART,UPI100262
+2025-12-01,2025-12,Dec 2025,Monday,1,False,Monthly Allowance,Income,credit,30000.0,30000.0,False,False,Bank,IMPS/POCKETMONEY/,BNK102697
+2025-12-02,2025-12,Dec 2025,Tuesday,2,False,Amazon,Shopping,debit,109.94,-109.94,False,True,UPI,Amazon Pay India,UPI100007
+2025-12-03,2025-12,Dec 2025,Wednesday,3,False,Electricity Board,Utilities & Bills,debit,260.31,-260.31,False,False,UPI,tsspdcl@upi,UPI100420
+2025-12-03,2025-12,Dec 2025,Wednesday,3,False,Airtel Recharge,Utilities & Bills,debit,279.83,-279.83,False,False,UPI,AIRTEL,UPI100028
+2025-12-03,2025-12,Dec 2025,Wednesday,3,False,Flipkart,Shopping,debit,676.68,-676.68,False,True,UPI,flipkart@upi,UPI100334
+2025-12-03,2025-12,Dec 2025,Wednesday,3,False,Zomato,Food & Dining,debit,110.0,-110.0,False,True,UPI,ZOMATO LTD,UPI100397
+2025-12-04,2025-12,Dec 2025,Thursday,4,False,Myntra,Shopping,debit,824.29,-824.29,False,True,UPI,myntra@upi,UPI100067
+2025-12-04,2025-12,Dec 2025,Thursday,4,False,Netflix,Subscriptions,debit,649.0,-649.0,True,True,UPI,NETFLIX,UPI102503
+2025-12-04,2025-12,Dec 2025,Thursday,4,False,Unknown Merchant,Uncategorized,debit,514.68,-514.68,False,False,UPI,Sent via UPI,UPI100218
+2025-12-04,2025-12,Dec 2025,Thursday,4,False,ATM Withdrawal,Cash & Transfers,debit,623.0,-623.0,False,False,UPI,ATM-HYD-80471,UPI100401
+2025-12-05,2025-12,Dec 2025,Friday,5,False,BigBasket,Groceries,debit,311.63,-311.63,False,False,Bank,BIGBASKET,BNK100053
+2025-12-05,2025-12,Dec 2025,Friday,5,False,Rapido,Transport,debit,61.0,-61.0,False,False,UPI,RAPIDO,UPI100161
+2025-12-05,2025-12,Dec 2025,Friday,5,False,Zomato,Food & Dining,debit,87.0,-87.0,False,True,UPI,zomato@hdfcbank,UPI100052
+2025-12-07,2025-12,Dec 2025,Sunday,7,True,College Canteen,Food & Dining,debit,32.5,-32.5,False,True,UPI,college canteen upi,UPI100149
+2025-12-07,2025-12,Dec 2025,Sunday,7,True,Indian Oil Petrol,Transport,debit,189.0,-189.0,False,False,UPI,HP PETROL PUMP,UPI100239
+2025-12-07,2025-12,Dec 2025,Sunday,7,True,Blinkit,Groceries,debit,153.93,-153.93,False,False,UPI,Blinkit  Grocery,UPI100245
+2025-12-07,2025-12,Dec 2025,Sunday,7,True,Unknown Merchant,Uncategorized,debit,481.07,-481.07,False,False,UPI,UPI-PERSONAL-20973,UPI100322
+2025-12-08,2025-12,Dec 2025,Monday,8,False,Swiggy,Food & Dining,debit,205.0,-205.0,False,True,UPI,UPI/swiggy/order/60829,UPI100265
+2025-12-08,2025-12,Dec 2025,Monday,8,False,Electricity Board,Utilities & Bills,debit,271.57,-271.57,False,False,UPI,tsspdcl@upi,UPI100333
+2025-12-08,2025-12,Dec 2025,Monday,8,False,Zomato,Food & Dining,debit,69.47,-69.47,False,True,UPI,ZOMATO LTD,UPI100091
+2025-12-08,2025-12,Dec 2025,Monday,8,False,Swiggy,Food & Dining,debit,216.68,-216.68,False,True,Bank,SWIGGY,BNK100423
+2025-12-08,2025-12,Dec 2025,Monday,8,False,Local Tiffin Center,Food & Dining,debit,45.39,-45.39,False,True,UPI,UPI/saitiffins/69327,UPI100282
+2025-12-08,2025-12,Dec 2025,Monday,8,False,Udemy,Education,debit,220.65,-220.65,False,False,UPI,udemy@upi,UPI100354
+2025-12-08,2025-12,Dec 2025,Monday,8,False,1mg,Health & Fitness,debit,96.47,-96.47,False,False,UPI,1mg online,UPI100210
+2025-12-09,2025-12,Dec 2025,Tuesday,9,False,Uber,Transport,debit,125.54,-125.54,False,False,UPI,Uber India Systems,UPI100324
+2025-12-09,2025-12,Dec 2025,Tuesday,9,False,Rapido,Transport,debit,59.17,-59.17,False,False,UPI,RAPIDO,UPI100177
+2025-12-09,2025-12,Dec 2025,Tuesday,9,False,Spotify,Subscriptions,debit,119.0,-119.0,True,True,UPI,SPOTIFY,UPI102509
+2025-12-09,2025-12,Dec 2025,Tuesday,9,False,Amazon,Shopping,debit,807.84,-807.84,False,True,UPI,Amazon Pay India,UPI100406
+2025-12-10,2025-12,Dec 2025,Wednesday,10,False,Swiggy,Food & Dining,debit,183.35,-183.35,False,True,UPI,SWIGGY,UPI100021
+2025-12-10,2025-12,Dec 2025,Wednesday,10,False,Zomato,Food & Dining,debit,83.32,-83.32,False,True,UPI,ZOMATO LTD,UPI100135
+2025-12-11,2025-12,Dec 2025,Thursday,11,False,Local Tiffin Center,Food & Dining,debit,19.95,-19.95,False,True,UPI,UPI/saitiffins/45236,UPI100314
+2025-12-11,2025-12,Dec 2025,Thursday,11,False,Local Tiffin Center,Food & Dining,debit,22.9,-22.9,False,True,UPI,SRI SAI TIFFINS,UPI100285
+2025-12-12,2025-12,Dec 2025,Friday,12,False,Flipkart,Shopping,debit,540.39,-540.39,False,True,UPI,FKRT  ORDER,UPI100105
+2025-12-13,2025-12,Dec 2025,Saturday,13,True,Amazon Prime,Subscriptions,debit,179.0,-179.0,True,True,UPI,Prime Membership,UPI102516
+2025-12-13,2025-12,Dec 2025,Saturday,13,True,Blinkit,Groceries,debit,243.3,-243.3,False,False,UPI,blinkit@upi,UPI100373
+2025-12-13,2025-12,Dec 2025,Saturday,13,True,Reliance Fresh,Groceries,debit,134.0,-134.0,False,False,UPI,Reliance Jio,UPI100043
+2025-12-13,2025-12,Dec 2025,Saturday,13,True,Flipkart,Shopping,debit,401.59,-401.59,False,True,UPI,FLIPKART,UPI100215
+2025-12-13,2025-12,Dec 2025,Saturday,13,True,Zomato,Food & Dining,debit,71.6,-71.6,False,True,UPI,UPI-ZOMATO-80131,UPI100015
+2025-12-14,2025-12,Dec 2025,Sunday,14,True,Swiggy,Food & Dining,debit,87.43,-87.43,False,True,UPI,swiggy@upi,UPI100292
+2025-12-14,2025-12,Dec 2025,Sunday,14,True,1mg,Health & Fitness,debit,129.0,-129.0,False,False,UPI,1mg@upi,UPI100402
+2025-12-15,2025-12,Dec 2025,Monday,15,False,BigBasket,Groceries,debit,193.57,-193.57,False,False,UPI,bigbasket online,UPI100377
+2025-12-16,2025-12,Dec 2025,Tuesday,16,False,Flipkart,Shopping,debit,1683.66,-1683.66,False,True,UPI,FKRT  ORDER,UPI100437
+2025-12-16,2025-12,Dec 2025,Tuesday,16,False,Myntra,Shopping,debit,367.57,-367.57,False,True,UPI,Myntra Designs,UPI100411
+2025-12-16,2025-12,Dec 2025,Tuesday,16,False,Nykaa,Shopping,debit,437.24,-437.24,False,True,UPI,NYKAA,UPI100367
+2025-12-17,2025-12,Dec 2025,Wednesday,17,False,Unknown Merchant,Uncategorized,debit,248.21,-248.21,False,False,UPI,P2P TRANSFER,UPI100422
+2025-12-18,2025-12,Dec 2025,Thursday,18,False,PVR Cinemas,Entertainment,debit,437.35,-437.35,False,True,UPI,pvr cinemas hyd,UPI100073
+2025-12-18,2025-12,Dec 2025,Thursday,18,False,Swiggy,Food & Dining,debit,64.95,-64.95,False,True,UPI,UPI/swiggy/order/8146,UPI100388
+2025-12-18,2025-12,Dec 2025,Thursday,18,False,Disney+ Hotstar,Subscriptions,debit,299.0,-299.0,True,True,UPI,hotstar@upi,UPI102517
+2025-12-19,2025-12,Dec 2025,Friday,19,False,College Canteen,Food & Dining,debit,27.74,-27.74,False,True,UPI,SNIST CANTEEN,UPI100307
+2025-12-19,2025-12,Dec 2025,Friday,19,False,College Canteen,Food & Dining,debit,32.87,-32.87,False,True,Bank,COLLEGE CANTEEN UPI,BNK100331
+2025-12-19,2025-12,Dec 2025,Friday,19,False,Local Tiffin Center,Food & Dining,debit,21.68,-21.68,False,True,UPI,SRI SAI TIFFINS,UPI100010
+2025-12-20,2025-12,Dec 2025,Saturday,20,True,Myntra,Shopping,debit,224.0,-224.0,False,True,UPI,MYNTRA  FASHION,UPI100061
+2025-12-21,2025-12,Dec 2025,Sunday,21,True,Airtel Recharge,Utilities & Bills,debit,327.48,-327.48,False,False,UPI,Bharti Airtel,UPI100185
+2025-12-21,2025-12,Dec 2025,Sunday,21,True,Unknown Merchant,Uncategorized,debit,787.42,-787.42,False,False,UPI,NWD CASH,UPI100037
+2025-12-22,2025-12,Dec 2025,Monday,22,False,BigBasket,Groceries,debit,192.0,-192.0,False,False,UPI,BIGBASKET,UPI100031
+2025-12-22,2025-12,Dec 2025,Monday,22,False,Amazon,Shopping,debit,1153.52,-1153.52,False,True,UPI,AMAZON SELLER SVCS,UPI100236
+2025-12-23,2025-12,Dec 2025,Tuesday,23,False,Blinkit,Groceries,debit,173.91,-173.91,False,False,UPI,UPI-BLINKIT-73102,UPI100438
+2025-12-23,2025-12,Dec 2025,Tuesday,23,False,YouTube Premium,Subscriptions,debit,129.0,-129.0,True,True,UPI,YouTube Premium,UPI102526
+2025-12-23,2025-12,Dec 2025,Tuesday,23,False,Unknown Merchant,Uncategorized,debit,539.12,-539.12,False,False,UPI,UPI-PERSONAL-5722,UPI100191
+2025-12-24,2025-12,Dec 2025,Wednesday,24,False,Dominos Pizza,Food & Dining,debit,174.75,-174.75,False,True,UPI,dominos pizza upi,UPI100379
+2025-12-24,2025-12,Dec 2025,Wednesday,24,False,Ola,Transport,debit,80.53,-80.53,False,False,UPI,Ola Cabs,UPI100318
+2025-12-24,2025-12,Dec 2025,Wednesday,24,False,Amazon,Shopping,debit,52.0,-52.0,False,True,Bank,PAY TO CONTACT,BNK100200
+2025-12-24,2025-12,Dec 2025,Wednesday,24,False,Zomato,Food & Dining,debit,91.0,-91.0,False,True,UPI,zomato online order,UPI100003
+2025-12-24,2025-12,Dec 2025,Wednesday,24,False,Swiggy,Food & Dining,debit,206.97,-206.97,False,True,UPI,swiggy@upi,UPI100204
+2025-12-25,2025-12,Dec 2025,Thursday,25,False,Blinkit,Groceries,debit,347.51,-347.51,False,False,UPI,BLINKIT,UPI100157
+2025-12-25,2025-12,Dec 2025,Thursday,25,False,Swiggy,Food & Dining,debit,69.15,-69.15,False,True,Bank,SWIGGY,BNK100431
+2025-12-25,2025-12,Dec 2025,Thursday,25,False,Jio Recharge,Utilities & Bills,debit,127.68,-127.68,False,False,UPI,jio prepaid recharge,UPI100251
+2025-12-25,2025-12,Dec 2025,Thursday,25,False,1mg,Health & Fitness,debit,245.28,-245.28,False,False,Bank,1MG ONLINE,BNK100293
+2025-12-25,2025-12,Dec 2025,Thursday,25,False,Amazon,Shopping,debit,125.64,-125.64,False,True,UPI,AMZN  Mktp,UPI100255
+2025-12-25,2025-12,Dec 2025,Thursday,25,False,Reliance Fresh,Groceries,debit,201.58,-201.58,False,False,UPI,Reliance Jio,UPI100077
+2025-12-25,2025-12,Dec 2025,Thursday,25,False,Unknown Merchant,Uncategorized,debit,59.71,-59.71,False,False,UPI,UPI/p2p/82959,UPI100072
+2025-12-26,2025-12,Dec 2025,Friday,26,False,BigBasket,Groceries,debit,211.42,-211.42,False,False,UPI,bigbasket@upi,UPI100227
+2025-12-26,2025-12,Dec 2025,Friday,26,False,Amazon,Shopping,debit,797.0,-797.0,False,True,UPI,AMAZON,UPI100170
+2025-12-26,2025-12,Dec 2025,Friday,26,False,Unknown Merchant,Uncategorized,debit,315.68,-315.68,False,False,UPI,Bigtree Entertainment,UPI100109
+2025-12-26,2025-12,Dec 2025,Friday,26,False,Starbucks,Food & Dining,debit,108.78,-108.78,False,True,UPI,Tata Starbucks,UPI100359
+2025-12-26,2025-12,Dec 2025,Friday,26,False,College Canteen,Food & Dining,debit,38.59,-38.59,False,True,UPI,UPI/canteen/87662,UPI100415
+2025-12-27,2025-12,Dec 2025,Saturday,27,True,College Canteen,Food & Dining,debit,22.0,-22.0,False,True,UPI,UPI/canteen/97289,UPI100302
+2025-12-27,2025-12,Dec 2025,Saturday,27,True,Uber,Transport,debit,118.45,-118.45,False,False,Bank,UBER*TRIP,BNK100347
+2025-12-27,2025-12,Dec 2025,Saturday,27,True,Flipkart,Shopping,debit,598.42,-598.42,False,True,UPI,Flipkart Internet,UPI100341
+2025-12-27,2025-12,Dec 2025,Saturday,27,True,Udemy,Education,debit,227.16,-227.16,False,False,UPI,UDEMY,UPI100074
+2025-12-28,2025-12,Dec 2025,Sunday,28,True,Uber,Transport,debit,158.77,-158.77,False,False,UPI,UBER  RIDES,UPI100118
+2025-12-28,2025-12,Dec 2025,Sunday,28,True,Ola,Transport,debit,79.38,-79.38,False,False,UPI,OLA,UPI100144
+2025-12-29,2025-12,Dec 2025,Monday,29,False,Local Tiffin Center,Food & Dining,debit,17.86,-17.86,False,True,UPI,tiffin center upi,UPI100175
+2025-12-29,2025-12,Dec 2025,Monday,29,False,Netflix,Subscriptions,debit,451.59,-451.59,True,True,UPI,FSN E Commerce,UPI100104
+2025-12-29,2025-12,Dec 2025,Monday,29,False,Local Tiffin Center,Food & Dining,debit,16.95,-16.95,False,True,UPI,UPI/saitiffins/10287,UPI100100
+2025-12-29,2025-12,Dec 2025,Monday,29,False,Unknown Merchant,Uncategorized,debit,186.0,-186.0,False,False,UPI,UPI-PERSONAL-56933,UPI100274
+2025-12-30,2025-12,Dec 2025,Tuesday,30,False,BigBasket,Groceries,debit,505.11,-505.11,False,False,UPI,BIGBASKET,UPI100197
+2025-12-30,2025-12,Dec 2025,Tuesday,30,False,Amazon,Shopping,debit,247.75,-247.75,False,True,UPI,PAY TO CONTACT,UPI100082
+2025-12-30,2025-12,Dec 2025,Tuesday,30,False,Amazon,Shopping,debit,408.0,-408.0,False,True,UPI,PAY TO CONTACT,UPI100121
+2025-12-31,2025-12,Dec 2025,Wednesday,31,False,Airtel Recharge,Utilities & Bills,debit,258.52,-258.52,False,False,UPI,Bharti Airtel,UPI100247
+2025-12-31,2025-12,Dec 2025,Wednesday,31,False,Uber,Transport,debit,151.46,-151.46,False,False,UPI,Uber India Systems,UPI100145
+2026-01-01,2026-01,Jan 2026,Thursday,1,False,Electricity Board,Utilities & Bills,debit,638.66,-638.66,False,False,UPI,POWER BILL PAYMENT,UPI100445
+2026-01-01,2026-01,Jan 2026,Thursday,1,False,Amazon,Shopping,debit,188.37,-188.37,False,True,UPI,AMAZON,UPI100630
+2026-01-01,2026-01,Jan 2026,Thursday,1,False,Rapido,Transport,debit,24.73,-24.73,False,False,Bank,UPI/RAPIDO/6706,BNK100839
+2026-01-01,2026-01,Jan 2026,Thursday,1,False,Monthly Allowance,Income,credit,30000.0,30000.0,False,False,Bank,UPI CR-FAMILY,BNK102705
+2026-01-02,2026-01,Jan 2026,Friday,2,False,Blinkit,Groceries,debit,118.11,-118.11,False,False,UPI,blinkit@upi,UPI100526
+2026-01-02,2026-01,Jan 2026,Friday,2,False,Myntra,Shopping,debit,986.49,-986.49,False,True,UPI,myntra@upi,UPI100757
+2026-01-02,2026-01,Jan 2026,Friday,2,False,Ola,Transport,debit,38.2,-38.2,False,False,Bank,OLA  RIDE,BNK100499
+2026-01-03,2026-01,Jan 2026,Saturday,3,True,Swiggy,Food & Dining,debit,86.22,-86.22,False,True,UPI,SWIGGY*ORDER,UPI100647
+2026-01-03,2026-01,Jan 2026,Saturday,3,True,Electricity Board,Utilities & Bills,debit,944.23,-944.23,False,False,Bank,ELECTRICITY BILL,BNK100799
+2026-01-03,2026-01,Jan 2026,Saturday,3,True,Cult.fit,Health & Fitness,debit,1299.0,-1299.0,True,False,UPI,cultfit@upi,UPI102561
+2026-01-03,2026-01,Jan 2026,Saturday,3,True,Dominos Pizza,Food & Dining,debit,205.8,-205.8,False,True,UPI,DOMINO'S PIZZA  HYD,UPI100530
+2026-01-04,2026-01,Jan 2026,Sunday,4,True,Local Tiffin Center,Food & Dining,debit,24.0,-24.0,False,True,UPI,UPI/saitiffins/16058,UPI100678
+2026-01-05,2026-01,Jan 2026,Monday,5,False,Airtel Recharge,Utilities & Bills,debit,84.94,-84.94,False,False,UPI,airtel@upi,UPI100808
+2026-01-05,2026-01,Jan 2026,Monday,5,False,Netflix,Subscriptions,debit,649.0,-649.0,True,True,UPI,Netflix.com,UPI102537
+2026-01-05,2026-01,Jan 2026,Monday,5,False,Local Tiffin Center,Food & Dining,debit,53.85,-53.85,False,True,UPI,UPI/saitiffins/23871,UPI100627
+2026-01-05,2026-01,Jan 2026,Monday,5,False,Udemy,Education,debit,171.94,-171.94,False,False,UPI,udemy@upi,UPI100693
+2026-01-06,2026-01,Jan 2026,Tuesday,6,False,Unknown Merchant,Uncategorized,debit,448.28,-448.28,False,False,UPI,UPI-PERSONAL-61305,UPI100719
+2026-01-06,2026-01,Jan 2026,Tuesday,6,False,BigBasket,Groceries,debit,563.0,-563.0,False,False,UPI,bigbasket@upi,UPI100686
+2026-01-06,2026-01,Jan 2026,Tuesday,6,False,Zomato,Food & Dining,debit,204.72,-204.72,False,True,UPI,zomato@hdfcbank,UPI100772
+2026-01-07,2026-01,Jan 2026,Wednesday,7,False,BookMyShow,Entertainment,debit,145.52,-145.52,False,True,UPI,BMS  TICKETS,UPI100692
+2026-01-07,2026-01,Jan 2026,Wednesday,7,False,Swiggy,Food & Dining,debit,184.69,-184.69,False,True,UPI,SWIGGY,UPI100817
+2026-01-07,2026-01,Jan 2026,Wednesday,7,False,College Canteen,Food & Dining,debit,20.23,-20.23,False,True,UPI,UPI/canteen/58749,UPI100784
+2026-01-07,2026-01,Jan 2026,Wednesday,7,False,Rapido,Transport,debit,59.0,-59.0,False,False,UPI,rapido bike,UPI100729
+2026-01-07,2026-01,Jan 2026,Wednesday,7,False,Zomato,Food & Dining,debit,158.0,-158.0,False,True,UPI,zomato@hdfcbank,UPI100621
+2026-01-08,2026-01,Jan 2026,Thursday,8,False,Zomato,Food & Dining,debit,219.81,-219.81,False,True,UPI,zomato online order,UPI100610
+2026-01-08,2026-01,Jan 2026,Thursday,8,False,Spotify,Subscriptions,debit,119.0,-119.0,True,True,UPI,Spotify India,UPI102539
+2026-01-09,2026-01,Jan 2026,Friday,9,False,1mg,Health & Fitness,debit,355.0,-355.0,False,False,Bank,1MG ONLINE,BNK100474
+2026-01-09,2026-01,Jan 2026,Friday,9,False,Zomato,Food & Dining,debit,80.97,-80.97,False,True,UPI,zomato@hdfcbank,UPI100732
+2026-01-09,2026-01,Jan 2026,Friday,9,False,Airtel Recharge,Utilities & Bills,debit,128.0,-128.0,False,False,Bank,AIRTEL@UPI,BNK100508
+2026-01-09,2026-01,Jan 2026,Friday,9,False,Flipkart,Shopping,debit,126.74,-126.74,False,True,UPI,FLIPKART,UPI100553
+2026-01-10,2026-01,Jan 2026,Saturday,10,True,Zomato,Food & Dining,debit,98.0,-98.0,False,True,UPI,Zomato*Order,UPI100566
+2026-01-10,2026-01,Jan 2026,Saturday,10,True,PVR Cinemas,Entertainment,debit,182.49,-182.49,False,True,UPI,PVR,UPI100704
+2026-01-10,2026-01,Jan 2026,Saturday,10,True,Rapido,Transport,debit,12.99,-12.99,False,False,UPI,UPI/rapido/79554,UPI100696
+2026-01-10,2026-01,Jan 2026,Saturday,10,True,ATM Withdrawal,Cash & Transfers,debit,723.0,-723.0,False,False,UPI,ATM-HYD-91480,UPI100540
+2026-01-10,2026-01,Jan 2026,Saturday,10,True,Blinkit,Groceries,debit,303.29,-303.29,False,False,Bank,BLINKIT  GROCERY,BNK100482
+2026-01-11,2026-01,Jan 2026,Sunday,11,True,Reliance Fresh,Groceries,debit,433.2,-433.2,False,False,UPI,Reliance Retail,UPI100517
+2026-01-12,2026-01,Jan 2026,Monday,12,False,Flipkart,Shopping,debit,1644.08,-1644.08,False,True,UPI,FKRT  ORDER,UPI100666
+2026-01-12,2026-01,Jan 2026,Monday,12,False,Reliance Fresh,Groceries,debit,173.67,-173.67,False,False,UPI,RELIANCE FRESH,UPI100805
+2026-01-12,2026-01,Jan 2026,Monday,12,False,Uber,Transport,debit,79.96,-79.96,False,False,UPI,UBER,UPI100638
+2026-01-12,2026-01,Jan 2026,Monday,12,False,Swiggy,Food & Dining,debit,73.41,-73.41,False,True,Bank,SWIGGY@UPI,BNK100616
+2026-01-12,2026-01,Jan 2026,Monday,12,False,Amazon,Shopping,debit,225.19,-225.19,False,True,UPI,Amazon Pay India,UPI100558
+2026-01-12,2026-01,Jan 2026,Monday,12,False,Airtel Recharge,Utilities & Bills,debit,109.46,-109.46,False,False,UPI,AIRTEL,UPI100845
+2026-01-13,2026-01,Jan 2026,Tuesday,13,False,Zomato,Food & Dining,debit,143.0,-143.0,False,True,Bank,ZOMATO@HDFCBANK,BNK100545
+2026-01-13,2026-01,Jan 2026,Tuesday,13,False,Rapido,Transport,debit,56.34,-56.34,False,False,UPI,rapido bike,UPI100723
+2026-01-14,2026-01,Jan 2026,Wednesday,14,False,Apollo Pharmacy,Health & Fitness,debit,54.0,-54.0,False,False,UPI,APOLLO  MEDS,UPI100493
+2026-01-14,2026-01,Jan 2026,Wednesday,14,False,Amazon,Shopping,debit,276.17,-276.17,False,True,UPI,Amazon*Order,UPI100695
+2026-01-14,2026-01,Jan 2026,Wednesday,14,False,Swiggy,Food & Dining,debit,140.85,-140.85,False,True,UPI,SWIGGY,UPI100825
+2026-01-15,2026-01,Jan 2026,Thursday,15,False,Amazon Prime,Subscriptions,debit,179.0,-179.0,True,True,UPI,Prime Membership,UPI102547
+2026-01-15,2026-01,Jan 2026,Thursday,15,False,Rapido,Transport,debit,12.67,-12.67,False,False,Bank,ROPPEN TRANSPORT,BNK100506
+2026-01-15,2026-01,Jan 2026,Thursday,15,False,Swiggy,Food & Dining,debit,139.3,-139.3,False,True,UPI,Swiggy Bundl Tech,UPI100739
+2026-01-16,2026-01,Jan 2026,Friday,16,False,Uber,Transport,debit,172.0,-172.0,False,False,UPI,Uber India Systems,UPI100468
+2026-01-17,2026-01,Jan 2026,Saturday,17,True,Netflix,Subscriptions,debit,743.0,-743.0,True,True,UPI,FSN E Commerce,UPI100791
+2026-01-17,2026-01,Jan 2026,Saturday,17,True,Airtel Recharge,Utilities & Bills,debit,249.76,-249.76,False,False,UPI,AIRTEL  RECHARGE,UPI100769
+2026-01-17,2026-01,Jan 2026,Saturday,17,True,Unknown Merchant,Uncategorized,debit,581.93,-581.93,False,False,UPI,NWD CASH,UPI100755
+2026-01-18,2026-01,Jan 2026,Sunday,18,True,Jio Recharge,Utilities & Bills,debit,103.0,-103.0,False,False,UPI,jio prepaid recharge,UPI100668
+2026-01-19,2026-01,Jan 2026,Monday,19,False,Uber,Transport,debit,124.13,-124.13,False,False,Bank,UBER  RIDES,BNK100738
+2026-01-19,2026-01,Jan 2026,Monday,19,False,Disney+ Hotstar,Subscriptions,debit,299.0,-299.0,True,True,UPI,Disney Hotstar,UPI102555
+2026-01-19,2026-01,Jan 2026,Monday,19,False,Amazon,Shopping,debit,245.95,-245.95,False,True,UPI,Amazon Pay India,UPI100830
+2026-01-20,2026-01,Jan 2026,Tuesday,20,False,Reliance Fresh,Groceries,debit,356.36,-356.36,False,False,UPI,Reliance Retail,UPI100656
+2026-01-20,2026-01,Jan 2026,Tuesday,20,False,Unknown Merchant,Uncategorized,debit,103.0,-103.0,False,False,UPI,P2P TRANSFER,UPI100776
+2026-01-20,2026-01,Jan 2026,Tuesday,20,False,Ola,Transport,debit,137.09,-137.09,False,False,Bank,OLA  RIDE,BNK100601
+2026-01-21,2026-01,Jan 2026,Wednesday,21,False,YouTube Premium,Subscriptions,debit,129.0,-129.0,True,True,UPI,YouTube Premium,UPI102557
+2026-01-21,2026-01,Jan 2026,Wednesday,21,False,Blinkit,Groceries,debit,245.91,-245.91,False,False,UPI,UPI-BLINKIT-17901,UPI100762
+2026-01-21,2026-01,Jan 2026,Wednesday,21,False,Rapido,Transport,debit,23.0,-23.0,False,False,Bank,UPI/RAPIDO/37160,BNK100620
+2026-01-21,2026-01,Jan 2026,Wednesday,21,False,Zomato,Food & Dining,debit,150.75,-150.75,False,True,UPI,zomato online order,UPI100457
+2026-01-22,2026-01,Jan 2026,Thursday,22,False,Nykaa,Shopping,debit,879.05,-879.05,False,True,UPI,nykaa@upi,UPI100760
+2026-01-22,2026-01,Jan 2026,Thursday,22,False,Electricity Board,Utilities & Bills,debit,473.76,-473.76,False,False,UPI,POWER BILL PAYMENT,UPI100848
+2026-01-22,2026-01,Jan 2026,Thursday,22,False,Amazon,Shopping,debit,1117.06,-1117.06,False,True,UPI,amazon@upi,UPI100679
+2026-01-22,2026-01,Jan 2026,Thursday,22,False,Uber,Transport,debit,121.98,-121.98,False,False,UPI,uber*trip,UPI100595
+2026-01-22,2026-01,Jan 2026,Thursday,22,False,Uber,Transport,debit,29.48,-29.48,False,False,UPI,UBER  RIDES,UPI100535
+2026-01-22,2026-01,Jan 2026,Thursday,22,False,Dominos Pizza,Food & Dining,debit,109.36,-109.36,False,True,Bank,DOMINOS PIZZA UPI,BNK100832
+2026-01-24,2026-01,Jan 2026,Saturday,24,True,1mg,Health & Fitness,debit,66.82,-66.82,False,False,UPI,1mg online,UPI100673
+2026-01-24,2026-01,Jan 2026,Saturday,24,True,ATM Withdrawal,Cash & Transfers,debit,232.0,-232.0,False,False,UPI,ATM WDL,UPI100519
+2026-01-24,2026-01,Jan 2026,Saturday,24,True,Amazon,Shopping,debit,174.0,-174.0,False,True,UPI,AMZN  Mktp,UPI100612
+2026-01-24,2026-01,Jan 2026,Saturday,24,True,1mg,Health & Fitness,debit,297.81,-297.81,False,False,UPI,1mg online,UPI100588
+2026-01-25,2026-01,Jan 2026,Sunday,25,True,Blinkit,Groceries,debit,189.58,-189.58,False,False,Bank,UPI-BLINKIT-43176,BNK100486
+2026-01-25,2026-01,Jan 2026,Sunday,25,True,Swiggy,Food & Dining,debit,124.14,-124.14,False,True,UPI,SWIGGY,UPI100625
+2026-01-25,2026-01,Jan 2026,Sunday,25,True,Amazon,Shopping,debit,117.0,-117.0,False,True,UPI,amazon@upi,UPI100454
+2026-01-26,2026-01,Jan 2026,Monday,26,False,Uber,Transport,debit,89.0,-89.0,False,False,UPI,Uber India Systems,UPI100747
+2026-01-27,2026-01,Jan 2026,Tuesday,27,False,Swiggy,Food & Dining,debit,81.61,-81.61,False,True,UPI,Swiggy*Instamart,UPI100741
+2026-01-27,2026-01,Jan 2026,Tuesday,27,False,Ola,Transport,debit,99.68,-99.68,False,False,UPI,Ola Cabs,UPI100706
+2026-01-27,2026-01,Jan 2026,Tuesday,27,False,Flipkart,Shopping,debit,1627.6,-1627.6,False,True,UPI,Flipkart*Order,UPI100764
+2026-01-27,2026-01,Jan 2026,Tuesday,27,False,Unknown Merchant,Uncategorized,debit,67.26,-67.26,False,False,UPI,UPI-PERSONAL-19140,UPI100789
+2026-01-28,2026-01,Jan 2026,Wednesday,28,False,College Canteen,Food & Dining,debit,18.5,-18.5,False,True,UPI,college canteen upi,UPI100713
+2026-01-28,2026-01,Jan 2026,Wednesday,28,False,Blinkit,Groceries,debit,129.0,-129.0,False,False,Bank,BLINKIT,BNK100579
+2026-01-29,2026-01,Jan 2026,Thursday,29,False,Zomato,Food & Dining,debit,206.32,-206.32,False,True,UPI,ZOMATO  PVT,UPI100749
+2026-01-29,2026-01,Jan 2026,Thursday,29,False,Uber,Transport,debit,43.25,-43.25,False,False,UPI,uber*trip,UPI100664
+2026-01-29,2026-01,Jan 2026,Thursday,29,False,Amazon,Shopping,debit,752.54,-752.54,False,True,UPI,AMAZON,UPI100563
+2026-01-30,2026-01,Jan 2026,Friday,30,False,Electricity Board,Utilities & Bills,debit,680.3,-680.3,False,False,UPI,POWER BILL PAYMENT,UPI100603
+2026-01-30,2026-01,Jan 2026,Friday,30,False,ATM Withdrawal,Cash & Transfers,debit,242.28,-242.28,False,False,UPI,ATM WDL,UPI100460
+2026-01-30,2026-01,Jan 2026,Friday,30,False,Rapido,Transport,debit,19.0,-19.0,False,False,Bank,ROPPEN TRANSPORT,BNK100571
+2026-01-31,2026-01,Jan 2026,Saturday,31,True,Uber,Transport,debit,29.97,-29.97,False,False,UPI,UBER  RIDES,UPI100645
+2026-01-31,2026-01,Jan 2026,Saturday,31,True,Blinkit,Groceries,debit,101.3,-101.3,False,False,Bank,UPI-BLINKIT-26166,BNK100768
+2026-02-01,2026-02,Feb 2026,Sunday,1,True,Cult.fit,Health & Fitness,debit,1299.0,-1299.0,True,False,UPI,CULTFIT,UPI102583
+2026-02-01,2026-02,Feb 2026,Sunday,1,True,Monthly Allowance,Income,credit,30000.0,30000.0,False,False,Bank,UPI CR-FAMILY,BNK102713
+2026-02-01,2026-02,Feb 2026,Sunday,1,True,Unknown Merchant,Uncategorized,debit,393.66,-393.66,False,False,UPI,P2P TRANSFER,UPI100904
+2026-02-02,2026-02,Feb 2026,Monday,2,False,Myntra,Shopping,debit,804.0,-804.0,False,True,UPI,MYNTRA  FASHION,UPI101150
+2026-02-02,2026-02,Feb 2026,Monday,2,False,BigBasket,Groceries,debit,454.0,-454.0,False,False,UPI,bigbasket online,UPI100884
+2026-02-02,2026-02,Feb 2026,Monday,2,False,Blinkit,Groceries,debit,283.0,-283.0,False,False,Bank,BLINKIT,BNK100854
+2026-02-02,2026-02,Feb 2026,Monday,2,False,Local Tiffin Center,Food & Dining,debit,25.6,-25.6,False,True,UPI,tiffin center upi,UPI101225
+2026-02-02,2026-02,Feb 2026,Monday,2,False,Uber,Transport,debit,87.33,-87.33,False,False,UPI,uber*trip,UPI101192
+2026-02-03,2026-02,Feb 2026,Tuesday,3,False,Rapido,Transport,debit,25.0,-25.0,False,False,Bank,RAPIDO,BNK101139
+2026-02-03,2026-02,Feb 2026,Tuesday,3,False,Indian Oil Petrol,Transport,debit,175.71,-175.71,False,False,UPI,HP PETROL PUMP,UPI101012
+2026-02-04,2026-02,Feb 2026,Wednesday,4,False,Zomato,Food & Dining,debit,108.82,-108.82,False,True,UPI,UPI-ZOMATO-74116,UPI101018
+2026-02-05,2026-02,Feb 2026,Thursday,5,False,Uber,Transport,debit,33.0,-33.0,False,False,Bank,UBER*TRIP,BNK100976
+2026-02-05,2026-02,Feb 2026,Thursday,5,False,Swiggy,Food & Dining,debit,156.71,-156.71,False,True,UPI,swiggy@upi,UPI101027
+2026-02-05,2026-02,Feb 2026,Thursday,5,False,Indian Oil Petrol,Transport,debit,176.5,-176.5,False,False,UPI,indianoil@upi,UPI101252
+2026-02-06,2026-02,Feb 2026,Friday,6,False,Netflix,Subscriptions,debit,649.0,-649.0,True,True,UPI,NETFLIX,UPI102566
+2026-02-07,2026-02,Feb 2026,Saturday,7,True,Swiggy,Food & Dining,debit,56.0,-56.0,False,True,Bank,ANI TECHNOLOGIES,BNK100960
+2026-02-07,2026-02,Feb 2026,Saturday,7,True,Myntra,Shopping,debit,1337.41,-1337.41,False,True,UPI,myntra@upi,UPI100912
+2026-02-07,2026-02,Feb 2026,Saturday,7,True,Amazon,Shopping,debit,1378.0,-1378.0,False,True,UPI,amazon@upi,UPI101078
+2026-02-08,2026-02,Feb 2026,Sunday,8,True,Flipkart,Shopping,debit,728.0,-728.0,False,True,UPI,FLIPKART,UPI101111
+2026-02-08,2026-02,Feb 2026,Sunday,8,True,Zomato,Food & Dining,debit,191.0,-191.0,False,True,Bank,UPI-ZOMATO-48467,BNK100892
+2026-02-08,2026-02,Feb 2026,Sunday,8,True,Local Tiffin Center,Food & Dining,debit,22.0,-22.0,False,True,Bank,TIFFIN CENTER UPI,BNK101248
+2026-02-09,2026-02,Feb 2026,Monday,9,False,Uber,Transport,debit,31.07,-31.07,False,False,UPI,uber@upi,UPI101233
+2026-02-09,2026-02,Feb 2026,Monday,9,False,Rapido,Transport,debit,13.0,-13.0,False,False,UPI,Roppen Transport,UPI100859
+2026-02-09,2026-02,Feb 2026,Monday,9,False,Spotify,Subscriptions,debit,119.0,-119.0,True,True,UPI,Spotify India,UPI102568
+2026-02-10,2026-02,Feb 2026,Tuesday,10,False,Swiggy,Food & Dining,debit,113.32,-113.32,False,True,UPI,Swiggy*Instamart,UPI100997
+2026-02-10,2026-02,Feb 2026,Tuesday,10,False,Ola,Transport,debit,74.82,-74.82,False,False,UPI,OLA,UPI100989
+2026-02-10,2026-02,Feb 2026,Tuesday,10,False,Nykaa,Shopping,debit,368.41,-368.41,False,True,UPI,NYKAA,UPI101038
+2026-02-10,2026-02,Feb 2026,Tuesday,10,False,Rapido,Transport,debit,16.0,-16.0,False,False,UPI,rapido bike,UPI100942
+2026-02-11,2026-02,Feb 2026,Wednesday,11,False,College Canteen,Food & Dining,debit,14.66,-14.66,False,True,UPI,UPI/canteen/97904,UPI101032
+2026-02-11,2026-02,Feb 2026,Wednesday,11,False,Rapido,Transport,debit,63.0,-63.0,False,False,UPI,UPI/rapido/70878,UPI101069
+2026-02-11,2026-02,Feb 2026,Wednesday,11,False,Rapido,Transport,debit,14.03,-14.03,False,False,UPI,rapido bike,UPI100877
+2026-02-11,2026-02,Feb 2026,Wednesday,11,False,Zomato,Food & Dining,debit,91.94,-91.94,False,True,UPI,ZOMATO  PVT,UPI101125
+2026-02-12,2026-02,Feb 2026,Thursday,12,False,Uber,Transport,debit,59.61,-59.61,False,False,UPI,UBER,UPI100895
+2026-02-12,2026-02,Feb 2026,Thursday,12,False,Myntra,Shopping,debit,252.46,-252.46,False,True,UPI,Myntra Designs,UPI100938
+2026-02-12,2026-02,Feb 2026,Thursday,12,False,Swiggy,Food & Dining,debit,154.0,-154.0,False,True,Bank,SWIGGY,BNK101193
+2026-02-13,2026-02,Feb 2026,Friday,13,False,Flipkart,Shopping,debit,450.16,-450.16,False,True,UPI,Flipkart Internet,UPI100885
+2026-02-13,2026-02,Feb 2026,Friday,13,False,BigBasket,Groceries,debit,147.07,-147.07,False,False,UPI,bigbasket online,UPI100969
+2026-02-13,2026-02,Feb 2026,Friday,13,False,Uber,Transport,debit,137.0,-137.0,False,False,UPI,Uber India Systems,UPI101212
+2026-02-13,2026-02,Feb 2026,Friday,13,False,Unknown Merchant,Uncategorized,debit,927.13,-927.13,False,False,Bank,NWD CASH,BNK101116
+2026-02-13,2026-02,Feb 2026,Friday,13,False,Swiggy,Food & Dining,debit,75.42,-75.42,False,True,UPI,Swiggy Bundl Tech,UPI101145
+2026-02-14,2026-02,Feb 2026,Saturday,14,True,Amazon,Shopping,debit,179.0,-179.0,False,True,UPI,AMAZON PRIME,UPI102573
+2026-02-14,2026-02,Feb 2026,Saturday,14,True,Swiggy,Food & Dining,debit,69.61,-69.61,False,True,UPI,SWIGGY*ORDER,UPI101200
+2026-02-14,2026-02,Feb 2026,Saturday,14,True,Swiggy,Food & Dining,debit,87.0,-87.0,False,True,UPI,swiggy@upi,UPI101103
+2026-02-15,2026-02,Feb 2026,Sunday,15,True,College Canteen,Food & Dining,debit,50.23,-50.23,False,True,UPI,UPI/canteen/42889,UPI100918
+2026-02-15,2026-02,Feb 2026,Sunday,15,True,Unknown Merchant,Uncategorized,debit,139.83,-139.83,False,False,UPI,Jubilant Foodworks,UPI101060
+2026-02-16,2026-02,Feb 2026,Monday,16,False,Uber,Transport,debit,74.0,-74.0,False,False,UPI,Uber India Systems,UPI101108
+2026-02-16,2026-02,Feb 2026,Monday,16,False,Ola,Transport,debit,58.98,-58.98,False,False,UPI,OLA  RIDE,UPI100872
+2026-02-16,2026-02,Feb 2026,Monday,16,False,Local Tiffin Center,Food & Dining,debit,16.91,-16.91,False,True,UPI,UPI/saitiffins/62263,UPI100933
+2026-02-18,2026-02,Feb 2026,Wednesday,18,False,Swiggy,Food & Dining,debit,201.47,-201.47,False,True,UPI,SWIGGY*ORDER,UPI101182
+2026-02-19,2026-02,Feb 2026,Thursday,19,False,Disney+ Hotstar,Subscriptions,debit,299.0,-299.0,True,True,UPI,hotstar@upi,UPI102577
+2026-02-19,2026-02,Feb 2026,Thursday,19,False,Blinkit,Groceries,debit,237.46,-237.46,False,False,Bank,UPI-BLINKIT-52712,BNK101092
+2026-02-19,2026-02,Feb 2026,Thursday,19,False,Nykaa,Shopping,debit,372.97,-372.97,False,True,UPI,nykaa@upi,UPI101053
+2026-02-19,2026-02,Feb 2026,Thursday,19,False,Airtel Recharge,Utilities & Bills,debit,217.75,-217.75,False,False,UPI,Bharti Airtel,UPI101136
+2026-02-20,2026-02,Feb 2026,Friday,20,False,Myntra,Shopping,debit,1122.73,-1122.73,False,True,UPI,MYNTRA,UPI101173
+2026-02-20,2026-02,Feb 2026,Friday,20,False,Dominos Pizza,Food & Dining,debit,236.79,-236.79,False,True,UPI,dominos pizza upi,UPI100948
+2026-02-20,2026-02,Feb 2026,Friday,20,False,Uber,Transport,debit,60.0,-60.0,False,False,UPI,uber@upi,UPI101164
+2026-02-21,2026-02,Feb 2026,Saturday,21,True,YouTube Premium,Subscriptions,debit,129.0,-129.0,True,True,UPI,GOOGLE YOUTUBEPREMIUM,UPI102581
+2026-02-21,2026-02,Feb 2026,Saturday,21,True,Local Tiffin Center,Food & Dining,debit,51.99,-51.99,False,True,UPI,UPI/saitiffins/17406,UPI100947
+2026-02-21,2026-02,Feb 2026,Saturday,21,True,Myntra,Shopping,debit,1195.7,-1195.7,False,True,UPI,myntra@upi,UPI101156
+2026-02-22,2026-02,Feb 2026,Sunday,22,True,Reliance Fresh,Groceries,debit,758.67,-758.67,False,False,UPI,RELIANCE SMART  HYD,UPI101203
+2026-02-22,2026-02,Feb 2026,Sunday,22,True,Unknown Merchant,Uncategorized,debit,151.13,-151.13,False,False,UPI,UPI-PERSONAL-42777,UPI101240
+2026-02-22,2026-02,Feb 2026,Sunday,22,True,Swiggy,Food & Dining,debit,100.61,-100.61,False,True,UPI,UPI/swiggy/order/32544,UPI101216
+2026-02-23,2026-02,Feb 2026,Monday,23,False,Blinkit,Groceries,debit,81.0,-81.0,False,False,UPI,UPI-BLINKIT-86979,UPI101097
+2026-02-23,2026-02,Feb 2026,Monday,23,False,Myntra,Shopping,debit,858.19,-858.19,False,True,UPI,myntra@upi,UPI101086
+2026-02-23,2026-02,Feb 2026,Monday,23,False,College Canteen,Food & Dining,debit,17.3,-17.3,False,True,UPI,SNIST CANTEEN,UPI101101
+2026-02-23,2026-02,Feb 2026,Monday,23,False,Myntra,Shopping,debit,688.47,-688.47,False,True,UPI,MYNTRA,UPI101191
+2026-02-23,2026-02,Feb 2026,Monday,23,False,Apollo Pharmacy,Health & Fitness,debit,360.89,-360.89,False,False,UPI,Apollo Hospitals,UPI100924
+2026-02-24,2026-02,Feb 2026,Tuesday,24,False,ATM Withdrawal,Cash & Transfers,debit,533.03,-533.03,False,False,UPI,ATM-HYD-54665,UPI100935
+2026-02-24,2026-02,Feb 2026,Tuesday,24,False,Udemy,Education,debit,184.38,-184.38,False,False,UPI,Udemy Online Courses,UPI101003
+2026-02-24,2026-02,Feb 2026,Tuesday,24,False,Airtel Recharge,Utilities & Bills,debit,286.0,-286.0,False,False,UPI,AIRTEL,UPI101046
+2026-02-24,2026-02,Feb 2026,Tuesday,24,False,Local Tiffin Center,Food & Dining,debit,32.44,-32.44,False,True,Bank,UPI/SAITIFFINS/32051,BNK101230
+2026-02-24,2026-02,Feb 2026,Tuesday,24,False,Rapido,Transport,debit,65.35,-65.35,False,False,Bank,RAPIDO,BNK101204
+2026-02-24,2026-02,Feb 2026,Tuesday,24,False,Udemy,Education,debit,218.0,-218.0,False,False,UPI,udemy@upi,UPI101063
+2026-02-25,2026-02,Feb 2026,Wednesday,25,False,Flipkart,Shopping,debit,796.37,-796.37,False,True,UPI,Flipkart*Order,UPI100949
+2026-02-26,2026-02,Feb 2026,Thursday,26,False,Ola,Transport,debit,123.07,-123.07,False,False,UPI,ola money,UPI100954
+2026-02-26,2026-02,Feb 2026,Thursday,26,False,Local Tiffin Center,Food & Dining,debit,17.95,-17.95,False,True,UPI,tiffin center upi,UPI101133
+2026-02-26,2026-02,Feb 2026,Thursday,26,False,Local Tiffin Center,Food & Dining,debit,24.0,-24.0,False,True,Bank,SRI SAI TIFFIN CNTR,BNK100867
+2026-02-27,2026-02,Feb 2026,Friday,27,False,College Canteen,Food & Dining,debit,19.0,-19.0,False,True,UPI,UPI/canteen/95519,UPI100982
+2026-03-01,2026-03,Mar 2026,Sunday,1,True,BigBasket,Groceries,debit,296.0,-296.0,False,False,Bank,BIGBASKET ONLINE,BNK101459
+2026-03-01,2026-03,Mar 2026,Sunday,1,True,Rapido,Transport,debit,66.06,-66.06,False,False,UPI,rapido bike,UPI101656
+2026-03-01,2026-03,Mar 2026,Sunday,1,True,Monthly Allowance,Income,credit,30000.0,30000.0,False,False,Bank,IMPS/POCKETMONEY/,BNK102719
+2026-03-01,2026-03,Mar 2026,Sunday,1,True,BookMyShow,Entertainment,debit,118.23,-118.23,False,True,UPI,BMS  TICKETS,UPI101291
+2026-03-02,2026-03,Mar 2026,Monday,2,False,Cult.fit,Health & Fitness,debit,1299.0,-1299.0,True,False,UPI,CULTFIT,UPI102624
+2026-03-03,2026-03,Mar 2026,Tuesday,3,False,Zomato,Food & Dining,debit,102.27,-102.27,False,True,Bank,ZOMATO LTD,BNK101378
+2026-03-03,2026-03,Mar 2026,Tuesday,3,False,Myntra,Shopping,debit,583.91,-583.91,False,True,UPI,MYNTRA  FASHION,UPI101329
+2026-03-03,2026-03,Mar 2026,Tuesday,3,False,Local Tiffin Center,Food & Dining,debit,20.87,-20.87,False,True,UPI,UPI/saitiffins/91502,UPI101645
+2026-03-04,2026-03,Mar 2026,Wednesday,4,False,Zomato,Food & Dining,debit,146.55,-146.55,False,True,Bank,ZOMATO*ORDER,BNK101644
+2026-03-04,2026-03,Mar 2026,Wednesday,4,False,Indian Oil Petrol,Transport,debit,256.0,-256.0,False,False,UPI,indianoil@upi,UPI101534
+2026-03-04,2026-03,Mar 2026,Wednesday,4,False,Zomato,Food & Dining,debit,132.99,-132.99,False,True,UPI,zomato online order,UPI101317
+2026-03-05,2026-03,Mar 2026,Thursday,5,False,Local Tiffin Center,Food & Dining,debit,17.26,-17.26,False,True,UPI,Sri Sai Tiffin Cntr,UPI101392
+2026-03-05,2026-03,Mar 2026,Thursday,5,False,Netflix,Subscriptions,debit,649.0,-649.0,True,True,UPI,NETFLIX,UPI102592
+2026-03-05,2026-03,Mar 2026,Thursday,5,False,Ola,Transport,debit,88.0,-88.0,False,False,UPI,OLA  RIDE,UPI101626
+2026-03-06,2026-03,Mar 2026,Friday,6,False,College Canteen,Food & Dining,debit,22.81,-22.81,False,True,UPI,SNIST CANTEEN,UPI101608
+2026-03-07,2026-03,Mar 2026,Saturday,7,True,Starbucks,Food & Dining,debit,226.63,-226.63,False,True,Bank,STARBUCKS,BNK101275
+2026-03-07,2026-03,Mar 2026,Saturday,7,True,College Canteen,Food & Dining,debit,29.0,-29.0,False,True,UPI,UPI/canteen/24583,UPI101427
+2026-03-08,2026-03,Mar 2026,Sunday,8,True,Reliance Fresh,Groceries,debit,372.88,-372.88,False,False,UPI,Reliance Retail,UPI101282
+2026-03-09,2026-03,Mar 2026,Monday,9,False,Blinkit,Groceries,debit,103.37,-103.37,False,False,UPI,blinkit@upi,UPI101525
+2026-03-09,2026-03,Mar 2026,Monday,9,False,Spotify,Subscriptions,debit,119.0,-119.0,True,True,UPI,Spotify India,UPI102600
+2026-03-10,2026-03,Mar 2026,Tuesday,10,False,Blinkit,Groceries,debit,77.69,-77.69,False,False,UPI,BLINKIT,UPI101464
+2026-03-10,2026-03,Mar 2026,Tuesday,10,False,Uber,Transport,debit,138.77,-138.77,False,False,UPI,UBER,UPI101434
+2026-03-10,2026-03,Mar 2026,Tuesday,10,False,Unknown Merchant,Uncategorized,debit,230.18,-230.18,False,False,UPI,Bigtree Entertainment,UPI101653
+2026-03-11,2026-03,Mar 2026,Wednesday,11,False,Unknown Merchant,Uncategorized,debit,23.0,-23.0,False,False,UPI,Sent via UPI,UPI101358
+2026-03-12,2026-03,Mar 2026,Thursday,12,False,Ola,Transport,debit,34.77,-34.77,False,False,UPI,ola money,UPI101350
+2026-03-12,2026-03,Mar 2026,Thursday,12,False,BookMyShow,Entertainment,debit,129.58,-129.58,False,True,UPI,BMS  TICKETS,UPI101463
+2026-03-12,2026-03,Mar 2026,Thursday,12,False,Uber,Transport,debit,145.0,-145.0,False,False,Bank,UBER,BNK101544
+2026-03-14,2026-03,Mar 2026,Saturday,14,True,Amazon Prime,Subscriptions,debit,179.0,-179.0,True,True,UPI,Prime Membership,UPI102603
+2026-03-15,2026-03,Mar 2026,Sunday,15,True,PVR Cinemas,Entertainment,debit,253.73,-253.73,False,True,UPI,PVR INOX LTD,UPI101536
+2026-03-15,2026-03,Mar 2026,Sunday,15,True,Blinkit,Groceries,debit,84.96,-84.96,False,False,UPI,UPI-BLINKIT-70168,UPI101488
+2026-03-15,2026-03,Mar 2026,Sunday,15,True,BigBasket,Groceries,debit,378.38,-378.38,False,False,UPI,bigbasket online,UPI101490
+2026-03-16,2026-03,Mar 2026,Monday,16,False,Rapido,Transport,debit,28.69,-28.69,False,False,UPI,UPI/rapido/42973,UPI101286
+2026-03-16,2026-03,Mar 2026,Monday,16,False,Uber,Transport,debit,65.48,-65.48,False,False,UPI,UBER  RIDES,UPI101522
+2026-03-16,2026-03,Mar 2026,Monday,16,False,Myntra,Shopping,debit,226.4,-226.4,False,True,UPI,MYNTRA  FASHION,UPI101628
+2026-03-17,2026-03,Mar 2026,Tuesday,17,False,Local Tiffin Center,Food & Dining,debit,40.5,-40.5,False,True,UPI,tiffin center upi,UPI101452
+2026-03-17,2026-03,Mar 2026,Tuesday,17,False,Swiggy,Food & Dining,debit,158.61,-158.61,False,True,UPI,SWIGGY,UPI101313
+2026-03-17,2026-03,Mar 2026,Tuesday,17,False,Unknown Merchant,Uncategorized,debit,616.0,-616.0,False,False,Bank,UPI/P2P/18771,BNK101567
+2026-03-17,2026-03,Mar 2026,Tuesday,17,False,Swiggy,Food & Dining,debit,106.63,-106.63,False,True,UPI,UPI/swiggy/order/81980,UPI101308
+2026-03-19,2026-03,Mar 2026,Thursday,19,False,Disney+ Hotstar,Subscriptions,debit,299.0,-299.0,True,True,UPI,HOTSTAR,UPI102606
+2026-03-19,2026-03,Mar 2026,Thursday,19,False,Blinkit,Groceries,debit,106.52,-106.52,False,False,UPI,UPI-BLINKIT-89740,UPI101346
+2026-03-19,2026-03,Mar 2026,Thursday,19,False,Dominos Pizza,Food & Dining,debit,219.68,-219.68,False,True,UPI,DOMINOS,UPI101363
+2026-03-19,2026-03,Mar 2026,Thursday,19,False,Reliance Fresh,Groceries,debit,265.83,-265.83,False,False,UPI,Reliance Jio,UPI101267
+2026-03-19,2026-03,Mar 2026,Thursday,19,False,Jio Recharge,Utilities & Bills,debit,152.25,-152.25,False,False,UPI,jio prepaid recharge,UPI101560
+2026-03-20,2026-03,Mar 2026,Friday,20,False,Blinkit,Groceries,debit,140.0,-140.0,False,False,UPI,blinkit@upi,UPI101404
+2026-03-20,2026-03,Mar 2026,Friday,20,False,Blinkit,Groceries,debit,353.0,-353.0,False,False,UPI,Grofers India,UPI101412
+2026-03-21,2026-03,Mar 2026,Saturday,21,True,Ola,Transport,debit,148.4,-148.4,False,False,UPI,Ola Cabs,UPI101296
+2026-03-21,2026-03,Mar 2026,Saturday,21,True,Apollo Pharmacy,Health & Fitness,debit,580.86,-580.86,False,False,UPI,APOLLO PHARMACY,UPI101323
+2026-03-21,2026-03,Mar 2026,Saturday,21,True,Swiggy,Food & Dining,debit,84.0,-84.0,False,True,UPI,Swiggy*Instamart,UPI101618
+2026-03-21,2026-03,Mar 2026,Saturday,21,True,Airtel Recharge,Utilities & Bills,debit,100.44,-100.44,False,False,UPI,airtel@upi,UPI101480
+2026-03-21,2026-03,Mar 2026,Saturday,21,True,Zomato,Food & Dining,debit,90.0,-90.0,False,True,UPI,Zomato*Order,UPI101580
+2026-03-21,2026-03,Mar 2026,Saturday,21,True,Unknown Merchant,Uncategorized,debit,178.21,-178.21,False,False,UPI,Bigtree Entertainment,UPI101418
+2026-03-21,2026-03,Mar 2026,Saturday,21,True,Indian Oil Petrol,Transport,debit,309.26,-309.26,False,False,Bank,HP PETROL PUMP,BNK101444
+2026-03-23,2026-03,Mar 2026,Monday,23,False,Reliance Fresh,Groceries,debit,164.15,-164.15,False,False,UPI,Reliance Retail,UPI101482
+2026-03-23,2026-03,Mar 2026,Monday,23,False,Flipkart,Shopping,debit,1557.33,-1557.33,False,True,UPI,Flipkart Internet,UPI101506
+2026-03-23,2026-03,Mar 2026,Monday,23,False,Dominos Pizza,Food & Dining,debit,114.73,-114.73,False,True,UPI,DOMINO'S PIZZA  HYD,UPI101497
+2026-03-23,2026-03,Mar 2026,Monday,23,False,YouTube Premium,Subscriptions,debit,129.0,-129.0,True,True,UPI,GOOGLE YOUTUBEPREMIUM,UPI102615
+2026-03-23,2026-03,Mar 2026,Monday,23,False,Flipkart,Shopping,debit,539.68,-539.68,False,True,UPI,FKRT  ORDER,UPI101436
+2026-03-24,2026-03,Mar 2026,Tuesday,24,False,Unknown Merchant,Uncategorized,debit,308.12,-308.12,False,False,UPI,UPI-PERSONAL-81828,UPI101396
+2026-03-24,2026-03,Mar 2026,Tuesday,24,False,Uber,Transport,debit,41.79,-41.79,False,False,UPI,Uber India Systems,UPI101638
+2026-03-24,2026-03,Mar 2026,Tuesday,24,False,Uber,Transport,debit,131.0,-131.0,False,False,UPI,Uber India Systems,UPI101299
+2026-03-24,2026-03,Mar 2026,Tuesday,24,False,College Canteen,Food & Dining,debit,17.0,-17.0,False,True,UPI,SNIST CANTEEN,UPI101473
+2026-03-24,2026-03,Mar 2026,Tuesday,24,False,Airtel Recharge,Utilities & Bills,debit,89.23,-89.23,False,False,Bank,AIRTEL@UPI,BNK101594
+2026-03-24,2026-03,Mar 2026,Tuesday,24,False,Starbucks,Food & Dining,debit,153.44,-153.44,False,True,UPI,Tata Starbucks,UPI101551
+2026-03-24,2026-03,Mar 2026,Tuesday,24,False,Reliance Fresh,Groceries,debit,194.49,-194.49,False,False,Bank,RELIANCE RETAIL,BNK101588
+2026-03-24,2026-03,Mar 2026,Tuesday,24,False,Airtel Recharge,Utilities & Bills,debit,296.92,-296.92,False,False,UPI,Bharti Airtel,UPI101387
+2026-03-25,2026-03,Mar 2026,Wednesday,25,False,Uber,Transport,debit,47.47,-47.47,False,False,UPI,Uber India Systems,UPI101372
+2026-03-25,2026-03,Mar 2026,Wednesday,25,False,Zomato,Food & Dining,debit,199.99,-199.99,False,True,UPI,zomato online order,UPI101631
+2026-03-26,2026-03,Mar 2026,Thursday,26,False,Rapido,Transport,debit,64.47,-64.47,False,False,UPI,RAPIDO,UPI101438
+2026-03-26,2026-03,Mar 2026,Thursday,26,False,Reliance Fresh,Groceries,debit,439.17,-439.17,False,False,UPI,RELIANCE SMART  HYD,UPI101370
+2026-03-27,2026-03,Mar 2026,Friday,27,False,Rapido,Transport,debit,16.0,-16.0,False,False,UPI,rapido bike,UPI101259
+2026-03-27,2026-03,Mar 2026,Friday,27,False,Rapido,Transport,debit,54.44,-54.44,False,False,UPI,RAPIDO,UPI101300
+2026-03-27,2026-03,Mar 2026,Friday,27,False,Unknown Merchant,Uncategorized,debit,71.85,-71.85,False,False,UPI,Sent via UPI,UPI101600
+2026-03-28,2026-03,Mar 2026,Saturday,28,True,Amazon,Shopping,debit,370.0,-370.0,False,True,UPI,AMAZON,UPI101514
+2026-03-28,2026-03,Mar 2026,Saturday,28,True,Unknown Merchant,Uncategorized,debit,139.97,-139.97,False,False,UPI,Jubilant Foodworks,UPI101337
+2026-03-28,2026-03,Mar 2026,Saturday,28,True,Zomato,Food & Dining,debit,74.5,-74.5,False,True,UPI,zomato online order,UPI101573
+2026-03-29,2026-03,Mar 2026,Sunday,29,True,Airtel Recharge,Utilities & Bills,debit,220.36,-220.36,False,False,UPI,AIRTEL,UPI101601
+2026-03-29,2026-03,Mar 2026,Sunday,29,True,Local Tiffin Center,Food & Dining,debit,47.0,-47.0,False,True,UPI,Sri Sai Tiffin Cntr,UPI101334
+2026-03-30,2026-03,Mar 2026,Monday,30,False,Zomato,Food & Dining,debit,217.0,-217.0,False,True,UPI,ZOMATO LTD,UPI101614
+2026-03-31,2026-03,Mar 2026,Tuesday,31,False,Swiggy,Food & Dining,debit,98.52,-98.52,False,True,Bank,SWIGGY,BNK101321
+2026-04-01,2026-04,Apr 2026,Wednesday,1,False,Amazon,Shopping,debit,571.99,-571.99,False,True,UPI,AMAZON SELLER SVCS,UPI101986
+2026-04-01,2026-04,Apr 2026,Wednesday,1,False,Airtel Recharge,Utilities & Bills,debit,127.0,-127.0,False,False,UPI,airtel@upi,UPI101679
+2026-04-01,2026-04,Apr 2026,Wednesday,1,False,Starbucks,Food & Dining,debit,103.88,-103.88,False,True,Bank,STARBUCKS COFFEE,BNK101890
+2026-04-01,2026-04,Apr 2026,Wednesday,1,False,College Canteen,Food & Dining,debit,34.0,-34.0,False,True,UPI,college canteen upi,UPI101803
+2026-04-01,2026-04,Apr 2026,Wednesday,1,False,Monthly Allowance,Income,credit,30000.0,30000.0,False,False,Bank,UPI CR-FAMILY,BNK102721
+2026-04-01,2026-04,Apr 2026,Wednesday,1,False,Swiggy,Food & Dining,debit,138.34,-138.34,False,True,UPI,SWIGGY*ORDER,UPI102054
+2026-04-02,2026-04,Apr 2026,Thursday,2,False,Local Tiffin Center,Food & Dining,debit,49.95,-49.95,False,True,UPI,Sri Sai Tiffin Cntr,UPI101729
+2026-04-02,2026-04,Apr 2026,Thursday,2,False,Amazon,Shopping,debit,810.46,-810.46,False,True,UPI,AMAZON SELLER SVCS,UPI102068
+2026-04-03,2026-04,Apr 2026,Friday,3,False,Local Tiffin Center,Food & Dining,debit,32.24,-32.24,False,True,UPI,SRI SAI TIFFINS,UPI101702
+2026-04-03,2026-04,Apr 2026,Friday,3,False,Unknown Merchant,Uncategorized,debit,514.64,-514.64,False,False,UPI,Sent via UPI,UPI101707
+2026-04-03,2026-04,Apr 2026,Friday,3,False,Zomato,Food & Dining,debit,196.31,-196.31,False,True,UPI,ZOMATO LTD,UPI101863
+2026-04-03,2026-04,Apr 2026,Friday,3,False,Swiggy,Food & Dining,debit,116.24,-116.24,False,True,UPI,SWIGGY*ORDER,UPI101668
+2026-04-03,2026-04,Apr 2026,Friday,3,False,Cult.fit,Health & Fitness,debit,1299.0,-1299.0,True,False,UPI,Curefit Healthcare,UPI102661
+2026-04-03,2026-04,Apr 2026,Friday,3,False,Flipkart,Shopping,debit,1322.25,-1322.25,False,True,UPI,flipkart@upi,UPI101849
+2026-04-04,2026-04,Apr 2026,Saturday,4,True,Local Tiffin Center,Food & Dining,debit,39.17,-39.17,False,True,UPI,SRI SAI TIFFINS,UPI101856
+2026-04-04,2026-04,Apr 2026,Saturday,4,True,Flipkart,Shopping,debit,1601.0,-1601.0,False,True,UPI,Flipkart Internet,UPI101841
+2026-04-05,2026-04,Apr 2026,Sunday,5,True,Ola,Transport,debit,96.0,-96.0,False,False,UPI,OLA  RIDE,UPI101975
+2026-04-05,2026-04,Apr 2026,Sunday,5,True,Swiggy,Food & Dining,debit,130.0,-130.0,False,True,UPI,SWIGGY*ORDER,UPI101812
+2026-04-06,2026-04,Apr 2026,Monday,6,False,Amazon,Shopping,debit,152.85,-152.85,False,True,UPI,AMAZON SELLER SVCS,UPI102067
+2026-04-06,2026-04,Apr 2026,Monday,6,False,Blinkit,Groceries,debit,122.85,-122.85,False,False,UPI,BLINKIT,UPI102042
+2026-04-06,2026-04,Apr 2026,Monday,6,False,Netflix,Subscriptions,debit,649.0,-649.0,True,True,UPI,Netflix.com,UPI102631
+2026-04-06,2026-04,Apr 2026,Monday,6,False,Rapido,Transport,debit,30.06,-30.06,False,False,UPI,RAPIDO,UPI101804
+2026-04-07,2026-04,Apr 2026,Tuesday,7,False,Dominos Pizza,Food & Dining,debit,295.85,-295.85,False,True,UPI,dominos pizza upi,UPI101771
+2026-04-07,2026-04,Apr 2026,Tuesday,7,False,ATM Withdrawal,Cash & Transfers,debit,1101.05,-1101.05,False,False,Bank,ATM-HYD-17880,BNK101759
+2026-04-07,2026-04,Apr 2026,Tuesday,7,False,Unknown Merchant,Uncategorized,debit,192.0,-192.0,False,False,Bank,P2P TRANSFER,BNK101744
+2026-04-07,2026-04,Apr 2026,Tuesday,7,False,Ola,Transport,debit,75.0,-75.0,False,False,UPI,ola money,UPI102035
+2026-04-07,2026-04,Apr 2026,Tuesday,7,False,Starbucks,Food & Dining,debit,126.59,-126.59,False,True,UPI,starbucks coffee,UPI101884
+2026-04-08,2026-04,Apr 2026,Wednesday,8,False,Myntra,Shopping,debit,443.54,-443.54,False,True,Bank,MYNTRA  FASHION,BNK101964
+2026-04-08,2026-04,Apr 2026,Wednesday,8,False,Spotify,Subscriptions,debit,119.0,-119.0,True,True,UPI,SPOTIFY,UPI102640
+2026-04-08,2026-04,Apr 2026,Wednesday,8,False,Nykaa,Shopping,debit,562.96,-562.96,False,True,Bank,NYKAA@UPI,BNK102007
+2026-04-09,2026-04,Apr 2026,Thursday,9,False,ATM Withdrawal,Cash & Transfers,debit,1108.0,-1108.0,False,False,UPI,ATM-HYD-51891,UPI101999
+2026-04-10,2026-04,Apr 2026,Friday,10,False,Ola,Transport,debit,40.79,-40.79,False,False,Bank,OLA,BNK102059
+2026-04-11,2026-04,Apr 2026,Saturday,11,True,Ola,Transport,debit,157.0,-157.0,False,False,UPI,Ola Cabs,UPI101991
+2026-04-11,2026-04,Apr 2026,Saturday,11,True,ATM Withdrawal,Cash & Transfers,debit,461.35,-461.35,False,False,Bank,ATM-HYD-19772,BNK102041
+2026-04-13,2026-04,Apr 2026,Monday,13,False,Ola,Transport,debit,57.22,-57.22,False,False,UPI,ola money,UPI101858
+2026-04-13,2026-04,Apr 2026,Monday,13,False,Unknown Merchant,Uncategorized,debit,231.0,-231.0,False,False,UPI,Sent via UPI,UPI101753
+2026-04-13,2026-04,Apr 2026,Monday,13,False,Flipkart,Shopping,debit,151.87,-151.87,False,True,UPI,Flipkart*Order,UPI101730
+2026-04-13,2026-04,Apr 2026,Monday,13,False,Uber,Transport,debit,143.08,-143.08,False,False,UPI,UBER  RIDES,UPI101980
+2026-04-13,2026-04,Apr 2026,Monday,13,False,Dominos Pizza,Food & Dining,debit,116.97,-116.97,False,True,Bank,DOMINOS,BNK101872
+2026-04-14,2026-04,Apr 2026,Tuesday,14,False,Blinkit,Groceries,debit,258.35,-258.35,False,False,UPI,Grofers India,UPI101669
+2026-04-14,2026-04,Apr 2026,Tuesday,14,False,Rapido,Transport,debit,57.75,-57.75,False,False,Bank,ROPPEN TRANSPORT,BNK102065
+2026-04-14,2026-04,Apr 2026,Tuesday,14,False,Amazon Prime,Subscriptions,debit,179.0,-179.0,True,True,UPI,Prime Membership,UPI102643
+2026-04-15,2026-04,Apr 2026,Wednesday,15,False,Unknown Merchant,Uncategorized,debit,129.77,-129.77,False,False,UPI,BB Daily,UPI101900
+2026-04-15,2026-04,Apr 2026,Wednesday,15,False,Swiggy,Food & Dining,debit,60.22,-60.22,False,True,UPI,SWIGGY,UPI101766
+2026-04-15,2026-04,Apr 2026,Wednesday,15,False,Local Tiffin Center,Food & Dining,debit,17.12,-17.12,False,True,UPI,UPI/saitiffins/93357,UPI101961
+2026-04-16,2026-04,Apr 2026,Thursday,16,False,Flipkart,Shopping,debit,522.4,-522.4,False,True,UPI,Flipkart*Order,UPI101779
+2026-04-16,2026-04,Apr 2026,Thursday,16,False,Rapido,Transport,debit,22.5,-22.5,False,False,UPI,rapido bike,UPI101787
+2026-04-16,2026-04,Apr 2026,Thursday,16,False,Airtel Recharge,Utilities & Bills,debit,163.83,-163.83,False,False,UPI,airtel prepaid,UPI101892
+2026-04-16,2026-04,Apr 2026,Thursday,16,False,Airtel Recharge,Utilities & Bills,debit,209.82,-209.82,False,False,UPI,Bharti Airtel,UPI101827
+2026-04-16,2026-04,Apr 2026,Thursday,16,False,Indian Oil Petrol,Transport,debit,322.37,-322.37,False,False,UPI,IOCL PETROL PUMP,UPI102069
+2026-04-17,2026-04,Apr 2026,Friday,17,False,Ola,Transport,debit,58.19,-58.19,False,False,UPI,ola money,UPI101682
+2026-04-17,2026-04,Apr 2026,Friday,17,False,Unknown Merchant,Uncategorized,debit,233.0,-233.0,False,False,UPI,Sent via UPI,UPI101674
+2026-04-17,2026-04,Apr 2026,Friday,17,False,Dominos Pizza,Food & Dining,debit,250.15,-250.15,False,True,UPI,DOMINOS,UPI101998
+2026-04-17,2026-04,Apr 2026,Friday,17,False,Local Tiffin Center,Food & Dining,debit,17.0,-17.0,False,True,UPI,SRI SAI TIFFINS,UPI101686
+2026-04-17,2026-04,Apr 2026,Friday,17,False,Zomato,Food & Dining,debit,247.03,-247.03,False,True,Bank,ZOMATO*ORDER,BNK101723
+2026-04-18,2026-04,Apr 2026,Saturday,18,True,Unknown Merchant,Uncategorized,debit,273.71,-273.71,False,False,UPI,Bigtree Entertainment,UPI101714
+2026-04-18,2026-04,Apr 2026,Saturday,18,True,Reliance Fresh,Groceries,debit,629.15,-629.15,False,False,UPI,RELIANCE FRESH,UPI101885
+2026-04-18,2026-04,Apr 2026,Saturday,18,True,Swiggy,Food & Dining,debit,71.53,-71.53,False,True,Bank,SWIGGY BUNDL TECH,BNK102050
+2026-04-18,2026-04,Apr 2026,Saturday,18,True,Indian Oil Petrol,Transport,debit,129.66,-129.66,False,False,UPI,HP PETROL PUMP,UPI101755
+2026-04-19,2026-04,Apr 2026,Sunday,19,True,Flipkart,Shopping,debit,866.73,-866.73,False,True,UPI,FLIPKART,UPI101939
+2026-04-19,2026-04,Apr 2026,Sunday,19,True,Disney+ Hotstar,Subscriptions,debit,299.0,-299.0,True,True,UPI,Disney Hotstar,UPI102650
+2026-04-19,2026-04,Apr 2026,Sunday,19,True,Airtel Recharge,Utilities & Bills,debit,90.84,-90.84,False,False,UPI,AIRTEL,UPI101739
+2026-04-19,2026-04,Apr 2026,Sunday,19,True,BigBasket,Groceries,debit,203.03,-203.03,False,False,UPI,BIGBASKET,UPI102026
+2026-04-19,2026-04,Apr 2026,Sunday,19,True,College Canteen,Food & Dining,debit,37.98,-37.98,False,True,Bank,COLLEGE CANTEEN UPI,BNK101936
+2026-04-20,2026-04,Apr 2026,Monday,20,False,Blinkit,Groceries,debit,99.0,-99.0,False,False,UPI,Grofers India,UPI101810
+2026-04-21,2026-04,Apr 2026,Tuesday,21,False,Rapido,Transport,debit,44.35,-44.35,False,False,UPI,UPI/rapido/56518,UPI101665
+2026-04-21,2026-04,Apr 2026,Tuesday,21,False,1mg,Health & Fitness,debit,104.0,-104.0,False,False,UPI,TATA 1MG,UPI101974
+2026-04-22,2026-04,Apr 2026,Wednesday,22,False,Myntra,Shopping,debit,467.17,-467.17,False,True,UPI,MYNTRA,UPI101818
+2026-04-22,2026-04,Apr 2026,Wednesday,22,False,BookMyShow,Entertainment,debit,91.0,-91.0,False,True,UPI,bookmyshow@upi,UPI101909
+2026-04-22,2026-04,Apr 2026,Wednesday,22,False,Zomato,Food & Dining,debit,86.18,-86.18,False,True,UPI,zomato@hdfcbank,UPI101797
+2026-04-23,2026-04,Apr 2026,Thursday,23,False,Blinkit,Groceries,debit,245.28,-245.28,False,False,UPI,BLINKIT,UPI101748
+2026-04-23,2026-04,Apr 2026,Thursday,23,False,Flipkart,Shopping,debit,1454.22,-1454.22,False,True,UPI,flipkart@upi,UPI101715
+2026-04-23,2026-04,Apr 2026,Thursday,23,False,Amazon,Shopping,debit,161.85,-161.85,False,True,UPI,AMAZON,UPI102078
+2026-04-23,2026-04,Apr 2026,Thursday,23,False,Unknown Merchant,Uncategorized,debit,129.0,-129.0,False,False,UPI,google@upi,UPI102654
+2026-04-24,2026-04,Apr 2026,Friday,24,False,Blinkit,Groceries,debit,230.41,-230.41,False,False,UPI,Grofers India,UPI101671
+2026-04-24,2026-04,Apr 2026,Friday,24,False,Zomato,Food & Dining,debit,117.45,-117.45,False,True,UPI,UPI-ZOMATO-36313,UPI101955
+2026-04-25,2026-04,Apr 2026,Saturday,25,True,Apollo Pharmacy,Health & Fitness,debit,558.0,-558.0,False,False,UPI,APOLLO PHARMACY,UPI101835
+2026-04-25,2026-04,Apr 2026,Saturday,25,True,College Canteen,Food & Dining,debit,17.56,-17.56,False,True,UPI,college canteen upi,UPI101796
+2026-04-25,2026-04,Apr 2026,Saturday,25,True,BookMyShow,Entertainment,debit,186.16,-186.16,False,True,UPI,bookmyshow@upi,UPI101956
+2026-04-25,2026-04,Apr 2026,Saturday,25,True,Ola,Transport,debit,36.0,-36.0,False,False,UPI,OLA  RIDE,UPI101658
+2026-04-25,2026-04,Apr 2026,Saturday,25,True,Swiggy,Food & Dining,debit,118.0,-118.0,False,True,UPI,ANI Technologies,UPI102049
+2026-04-26,2026-04,Apr 2026,Sunday,26,True,Flipkart,Shopping,debit,711.66,-711.66,False,True,Bank,FLIPKART*ORDER,BNK101780
+2026-04-26,2026-04,Apr 2026,Sunday,26,True,Blinkit,Groceries,debit,120.58,-120.58,False,False,UPI,Blinkit  Grocery,UPI101711
+2026-04-26,2026-04,Apr 2026,Sunday,26,True,Unknown Merchant,Uncategorized,debit,65.0,-65.0,False,False,Bank,UPI/P2P/56492,BNK101918
+2026-04-27,2026-04,Apr 2026,Monday,27,False,Amazon,Shopping,debit,699.86,-699.86,False,True,UPI,amazon@upi,UPI101920
+2026-04-27,2026-04,Apr 2026,Monday,27,False,BigBasket,Groceries,debit,664.63,-664.63,False,False,UPI,Supermarket Grocery,UPI101800
+2026-04-27,2026-04,Apr 2026,Monday,27,False,Zomato,Food & Dining,debit,110.0,-110.0,False,True,UPI,ZOMATO  PVT,UPI101757
+2026-04-27,2026-04,Apr 2026,Monday,27,False,Apollo Pharmacy,Health & Fitness,debit,241.0,-241.0,False,False,UPI,APOLLO  MEDS,UPI101913
+2026-04-27,2026-04,Apr 2026,Monday,27,False,Apollo Pharmacy,Health & Fitness,debit,325.32,-325.32,False,False,UPI,Apollo Hospitals,UPI102012
+2026-04-27,2026-04,Apr 2026,Monday,27,False,BigBasket,Groceries,debit,583.0,-583.0,False,False,UPI,BIGBASKET,UPI101969
+2026-04-27,2026-04,Apr 2026,Monday,27,False,Flipkart,Shopping,debit,227.0,-227.0,False,True,UPI,flipkart@upi,UPI101832
+2026-04-27,2026-04,Apr 2026,Monday,27,False,Swiggy,Food & Dining,debit,174.87,-174.87,False,True,UPI,Swiggy Bundl Tech,UPI101948
+2026-04-28,2026-04,Apr 2026,Tuesday,28,False,College Canteen,Food & Dining,debit,13.0,-13.0,False,True,UPI,UPI/canteen/98080,UPI101693
+2026-04-28,2026-04,Apr 2026,Tuesday,28,False,Zomato,Food & Dining,debit,132.97,-132.97,False,True,UPI,zomato@hdfcbank,UPI101957
+2026-04-29,2026-04,Apr 2026,Wednesday,29,False,Ola,Transport,debit,77.42,-77.42,False,False,UPI,OLA  RIDE,UPI101916
+2026-04-29,2026-04,Apr 2026,Wednesday,29,False,Unknown Merchant,Uncategorized,debit,210.91,-210.91,False,False,UPI,UPI/p2p/57534,UPI101875
+2026-04-29,2026-04,Apr 2026,Wednesday,29,False,Unknown Merchant,Uncategorized,debit,127.17,-127.17,False,False,UPI,UPI/p2p/30131,UPI102018
+2026-04-29,2026-04,Apr 2026,Wednesday,29,False,Swiggy,Food & Dining,debit,195.47,-195.47,False,True,UPI,Swiggy*Instamart,UPI101943
+2026-04-30,2026-04,Apr 2026,Thursday,30,False,Apollo Pharmacy,Health & Fitness,debit,427.0,-427.0,False,False,UPI,apollo@upi,UPI101736
+2026-04-30,2026-04,Apr 2026,Thursday,30,False,Zomato,Food & Dining,debit,228.42,-228.42,False,True,UPI,Zomato*Order,UPI102066
+2026-04-30,2026-04,Apr 2026,Thursday,30,False,Rapido,Transport,debit,56.57,-56.57,False,False,UPI,UPI/rapido/15748,UPI101927
+2026-05-01,2026-05,May 2026,Friday,1,False,Unknown Merchant,Uncategorized,credit,30000.0,30000.0,False,False,Bank,FUND TRANSFER CR,BNK102727
+2026-05-01,2026-05,May 2026,Friday,1,False,Unknown Merchant,Uncategorized,debit,257.39,-257.39,False,False,UPI,UPI-PERSONAL-19530,UPI102307
+2026-05-01,2026-05,May 2026,Friday,1,False,Unknown Merchant,Uncategorized,debit,241.77,-241.77,False,False,UPI,UPI/p2p/73512,UPI102180
+2026-05-01,2026-05,May 2026,Friday,1,False,College Canteen,Food & Dining,debit,25.14,-25.14,False,True,UPI,SNIST CANTEEN,UPI102396
+2026-05-02,2026-05,May 2026,Saturday,2,True,Swiggy,Food & Dining,debit,71.58,-71.58,False,True,UPI,SWIGGY*ORDER,UPI102216
+2026-05-02,2026-05,May 2026,Saturday,2,True,Cult.fit,Health & Fitness,debit,1299.0,-1299.0,True,False,UPI,CULTFIT,UPI102692
+2026-05-02,2026-05,May 2026,Saturday,2,True,Unknown Merchant,Uncategorized,debit,520.82,-520.82,False,False,UPI,BB Daily,UPI102157
+2026-05-03,2026-05,May 2026,Sunday,3,True,Flipkart,Shopping,debit,352.84,-352.84,False,True,UPI,FLIPKART,UPI102318
+2026-05-03,2026-05,May 2026,Sunday,3,True,Local Tiffin Center,Food & Dining,debit,33.9,-33.9,False,True,UPI,Sri Sai Tiffin Cntr,UPI102486
+2026-05-03,2026-05,May 2026,Sunday,3,True,Zomato,Food & Dining,debit,191.26,-191.26,False,True,Bank,ZOMATO LTD,BNK102088
+2026-05-04,2026-05,May 2026,Monday,4,False,Netflix,Subscriptions,debit,649.0,-649.0,True,True,UPI,NETFLIX  SUBSCRIPTION,UPI102662
+2026-05-04,2026-05,May 2026,Monday,4,False,Nykaa,Shopping,debit,145.23,-145.23,False,True,UPI,nykaa@upi,UPI102161
+2026-05-04,2026-05,May 2026,Monday,4,False,Uber,Transport,debit,171.88,-171.88,False,False,UPI,UBER,UPI102142
+2026-05-04,2026-05,May 2026,Monday,4,False,Uber,Transport,debit,32.8,-32.8,False,False,Bank,UBER,BNK102090
+2026-05-04,2026-05,May 2026,Monday,4,False,Zomato,Food & Dining,debit,78.82,-78.82,False,True,Bank,ZOMATO@HDFCBANK,BNK102427
+2026-05-04,2026-05,May 2026,Monday,4,False,Uber,Transport,debit,36.83,-36.83,False,False,UPI,uber@upi,UPI102460
+2026-05-05,2026-05,May 2026,Tuesday,5,False,Reliance Fresh,Groceries,debit,124.85,-124.85,False,False,Bank,RELIANCE FRESH,BNK102426
+2026-05-05,2026-05,May 2026,Tuesday,5,False,PVR Cinemas,Entertainment,debit,218.39,-218.39,False,True,UPI,PVR,UPI102365
+2026-05-05,2026-05,May 2026,Tuesday,5,False,1mg,Health & Fitness,debit,429.84,-429.84,False,False,UPI,TATA 1MG,UPI102346
+2026-05-06,2026-05,May 2026,Wednesday,6,False,Unknown Merchant,Uncategorized,debit,602.59,-602.59,False,False,UPI,UPI-PERSONAL-70888,UPI102277
+2026-05-06,2026-05,May 2026,Wednesday,6,False,Amazon,Shopping,debit,160.24,-160.24,False,True,Bank,AMAZON*ORDER,BNK102402
+2026-05-06,2026-05,May 2026,Wednesday,6,False,Blinkit,Groceries,debit,370.03,-370.03,False,False,Bank,BLINKIT,BNK102236
+2026-05-06,2026-05,May 2026,Wednesday,6,False,Unknown Merchant,Uncategorized,debit,224.4,-224.4,False,False,UPI,Sent via UPI,UPI102204
+2026-05-06,2026-05,May 2026,Wednesday,6,False,Zomato,Food & Dining,debit,103.6,-103.6,False,True,UPI,ZOMATO  PVT,UPI102398
+2026-05-06,2026-05,May 2026,Wednesday,6,False,Myntra,Shopping,debit,896.0,-896.0,False,True,UPI,Myntra Designs,UPI102182
+2026-05-07,2026-05,May 2026,Thursday,7,False,Starbucks,Food & Dining,debit,187.96,-187.96,False,True,UPI,starbucks coffee,UPI102082
+2026-05-07,2026-05,May 2026,Thursday,7,False,Local Tiffin Center,Food & Dining,debit,36.4,-36.4,False,True,UPI,UPI/saitiffins/48290,UPI102258
+2026-05-07,2026-05,May 2026,Thursday,7,False,Unknown Merchant,Uncategorized,debit,190.25,-190.25,False,False,UPI,P2P TRANSFER,UPI102411
+2026-05-08,2026-05,May 2026,Friday,8,False,PVR Cinemas,Entertainment,debit,130.0,-130.0,False,True,UPI,PVR INOX LTD,UPI102369
+2026-05-09,2026-05,May 2026,Saturday,9,True,Unknown Merchant,Uncategorized,debit,199.43,-199.43,False,False,Bank,UPI/P2P/23898,BNK102089
+2026-05-09,2026-05,May 2026,Saturday,9,True,Unknown Merchant,Uncategorized,debit,477.99,-477.99,False,False,UPI,P2P TRANSFER,UPI102099
+2026-05-09,2026-05,May 2026,Saturday,9,True,Uber,Transport,debit,74.39,-74.39,False,False,UPI,Uber India Systems,UPI102446
+2026-05-09,2026-05,May 2026,Saturday,9,True,Unknown Merchant,Uncategorized,debit,192.55,-192.55,False,False,UPI,Jubilant Foodworks,UPI102292
+2026-05-09,2026-05,May 2026,Saturday,9,True,Spotify,Subscriptions,debit,119.0,-119.0,True,True,UPI,spotify@upi,UPI102668
+2026-05-09,2026-05,May 2026,Saturday,9,True,Swiggy,Food & Dining,debit,144.16,-144.16,False,True,UPI,UPI/swiggy/order/93349,UPI102124
+2026-05-09,2026-05,May 2026,Saturday,9,True,Swiggy,Food & Dining,debit,124.59,-124.59,False,True,UPI,SWIGGY*ORDER,UPI102239
+2026-05-11,2026-05,May 2026,Monday,11,False,Unknown Merchant,Uncategorized,debit,597.0,-597.0,False,False,UPI,UPI/p2p/2699,UPI102224
+2026-05-11,2026-05,May 2026,Monday,11,False,Unknown Merchant,Uncategorized,debit,128.63,-128.63,False,False,UPI,Jubilant Foodworks,UPI102333
+2026-05-12,2026-05,May 2026,Tuesday,12,False,Rapido,Transport,debit,56.68,-56.68,False,False,UPI,UPI/rapido/31079,UPI102444
+2026-05-12,2026-05,May 2026,Tuesday,12,False,Indian Oil Petrol,Transport,debit,322.5,-322.5,False,False,UPI,INDIAN OIL,UPI102164
+2026-05-12,2026-05,May 2026,Tuesday,12,False,Zomato,Food & Dining,debit,117.91,-117.91,False,True,Bank,ZOMATO  PVT,BNK102262
+2026-05-13,2026-05,May 2026,Wednesday,13,False,ATM Withdrawal,Cash & Transfers,debit,879.7,-879.7,False,False,UPI,ATM-HYD-73365,UPI102469
+2026-05-13,2026-05,May 2026,Wednesday,13,False,Rapido,Transport,debit,64.83,-64.83,False,False,UPI,Roppen Transport,UPI102388
+2026-05-13,2026-05,May 2026,Wednesday,13,False,Indian Oil Petrol,Transport,debit,182.22,-182.22,False,False,UPI,IOCL PETROL PUMP,UPI102140
+2026-05-14,2026-05,May 2026,Thursday,14,False,Zomato,Food & Dining,debit,68.56,-68.56,False,True,UPI,ZOMATO  PVT,UPI102173
+2026-05-14,2026-05,May 2026,Thursday,14,False,1mg,Health & Fitness,debit,393.89,-393.89,False,False,UPI,TATA 1MG,UPI102286
+2026-05-15,2026-05,May 2026,Friday,15,False,BigBasket,Groceries,debit,633.3,-633.3,False,False,UPI,bigbasket online,UPI102092
+2026-05-15,2026-05,May 2026,Friday,15,False,Udemy,Education,debit,190.61,-190.61,False,False,UPI,Udemy Online Courses,UPI102341
+2026-05-15,2026-05,May 2026,Friday,15,False,Amazon,Shopping,debit,179.0,-179.0,False,True,UPI,AMAZON PRIME,UPI102675
+2026-05-16,2026-05,May 2026,Saturday,16,True,Unknown Merchant,Uncategorized,debit,742.13,-742.13,False,False,UPI,NWD CASH,UPI102356
+2026-05-16,2026-05,May 2026,Saturday,16,True,Ola,Transport,debit,72.41,-72.41,False,False,UPI,OLA  RIDE,UPI102401
+2026-05-17,2026-05,May 2026,Sunday,17,True,BigBasket,Groceries,debit,141.09,-141.09,False,False,UPI,bigbasket online,UPI102296
+2026-05-17,2026-05,May 2026,Sunday,17,True,Amazon,Shopping,debit,267.58,-267.58,False,True,Bank,AMAZON SELLER SVCS,BNK102417
+2026-05-17,2026-05,May 2026,Sunday,17,True,Zomato,Food & Dining,debit,130.0,-130.0,False,True,UPI,Zomato*Order,UPI102362
+2026-05-17,2026-05,May 2026,Sunday,17,True,Rapido,Transport,debit,27.58,-27.58,False,False,Bank,RAPIDO,BNK102276
+2026-05-17,2026-05,May 2026,Sunday,17,True,College Canteen,Food & Dining,debit,48.0,-48.0,False,True,Bank,UPI/CANTEEN/74872,BNK102403
+2026-05-18,2026-05,May 2026,Monday,18,False,BookMyShow,Entertainment,debit,149.0,-149.0,False,True,Bank,BOOKMYSHOW@UPI,BNK102219
+2026-05-18,2026-05,May 2026,Monday,18,False,Starbucks,Food & Dining,debit,92.99,-92.99,False,True,UPI,Tata Starbucks,UPI102218
+2026-05-18,2026-05,May 2026,Monday,18,False,Ola,Transport,debit,44.76,-44.76,False,False,UPI,ola money,UPI102305
+2026-05-19,2026-05,May 2026,Tuesday,19,False,ATM Withdrawal,Cash & Transfers,debit,400.72,-400.72,False,False,Bank,ATM-HYD-97440,BNK102472
+2026-05-19,2026-05,May 2026,Tuesday,19,False,Disney+ Hotstar,Subscriptions,debit,299.0,-299.0,True,True,UPI,Disney Hotstar,UPI102677
+2026-05-20,2026-05,May 2026,Wednesday,20,False,Zomato,Food & Dining,debit,172.0,-172.0,False,True,UPI,ZOMATO  PVT,UPI102196
+2026-05-20,2026-05,May 2026,Wednesday,20,False,Zomato,Food & Dining,debit,80.82,-80.82,False,True,UPI,ZOMATO LTD,UPI102171
+2026-05-20,2026-05,May 2026,Wednesday,20,False,Airtel Recharge,Utilities & Bills,debit,84.44,-84.44,False,False,Bank,BHARTI AIRTEL,BNK102115
+2026-05-20,2026-05,May 2026,Wednesday,20,False,Starbucks,Food & Dining,debit,175.77,-175.77,False,True,Bank,STARBUCKS COFFEE,BNK102202
+2026-05-20,2026-05,May 2026,Wednesday,20,False,Unknown Merchant,Uncategorized,debit,272.0,-272.0,False,False,UPI,Jubilant Foodworks,UPI102313
+2026-05-20,2026-05,May 2026,Wednesday,20,False,Uber,Transport,debit,157.13,-157.13,False,False,UPI,Uber India Systems,UPI102187
+2026-05-21,2026-05,May 2026,Thursday,21,False,Apollo Pharmacy,Health & Fitness,debit,52.49,-52.49,False,False,Bank,APOLLO  MEDS,BNK102350
+2026-05-22,2026-05,May 2026,Friday,22,False,BigBasket,Groceries,debit,403.77,-403.77,False,False,UPI,BIGBASKET,UPI102323
+2026-05-22,2026-05,May 2026,Friday,22,False,Swiggy,Food & Dining,debit,64.32,-64.32,False,True,UPI,UPI/swiggy/order/85072,UPI102294
+2026-05-22,2026-05,May 2026,Friday,22,False,Zomato,Food & Dining,debit,74.29,-74.29,False,True,UPI,zomato@hdfcbank,UPI102436
+2026-05-22,2026-05,May 2026,Friday,22,False,Blinkit,Groceries,debit,120.99,-120.99,False,False,UPI,Blinkit  Grocery,UPI102326
+2026-05-22,2026-05,May 2026,Friday,22,False,Unknown Merchant,Uncategorized,debit,129.0,-129.0,False,False,UPI,google@upi,UPI102686
+2026-05-23,2026-05,May 2026,Saturday,23,True,Rapido,Transport,debit,43.5,-43.5,False,False,UPI,RAPIDO,UPI102131
+2026-05-23,2026-05,May 2026,Saturday,23,True,College Canteen,Food & Dining,debit,46.0,-46.0,False,True,UPI,college canteen upi,UPI102086
+2026-05-23,2026-05,May 2026,Saturday,23,True,Uber,Transport,debit,165.0,-165.0,False,False,UPI,UBER,UPI102476
+2026-05-24,2026-05,May 2026,Sunday,24,True,Swiggy,Food & Dining,debit,173.88,-173.88,False,True,UPI,SWIGGY,UPI102455
+2026-05-24,2026-05,May 2026,Sunday,24,True,Blinkit,Groceries,debit,262.97,-262.97,False,False,UPI,blinkit@upi,UPI102311
+2026-05-27,2026-05,May 2026,Wednesday,27,False,Unknown Merchant,Uncategorized,debit,59.0,-59.0,False,False,UPI,P2P TRANSFER,UPI102494
+2026-05-27,2026-05,May 2026,Wednesday,27,False,Zomato,Food & Dining,debit,139.94,-139.94,False,True,UPI,zomato@hdfcbank,UPI102132
+2026-05-27,2026-05,May 2026,Wednesday,27,False,Rapido,Transport,debit,19.46,-19.46,False,False,UPI,rapido bike,UPI102379
+2026-05-28,2026-05,May 2026,Thursday,28,False,Unknown Merchant,Uncategorized,debit,53.25,-53.25,False,False,UPI,P2P TRANSFER,UPI102107
+2026-05-28,2026-05,May 2026,Thursday,28,False,Apollo Pharmacy,Health & Fitness,debit,80.61,-80.61,False,False,UPI,APOLLO  MEDS,UPI102138
+2026-05-29,2026-05,May 2026,Friday,29,False,Flipkart,Shopping,debit,1368.54,-1368.54,False,True,UPI,flipkart@upi,UPI102211
+2026-05-30,2026-05,May 2026,Saturday,30,True,Electricity Board,Utilities & Bills,debit,616.45,-616.45,False,False,UPI,tsspdcl@upi,UPI102233
+2026-05-30,2026-05,May 2026,Saturday,30,True,Swiggy,Food & Dining,debit,86.29,-86.29,False,True,UPI,UPI/swiggy/order/82968,UPI102244
+2026-05-30,2026-05,May 2026,Saturday,30,True,Reliance Fresh,Groceries,debit,301.34,-301.34,False,False,Bank,RELIANCE FRESH,BNK102370
+2026-05-31,2026-05,May 2026,Sunday,31,True,Airtel Recharge,Utilities & Bills,debit,200.58,-200.58,False,False,UPI,airtel prepaid,UPI102151
+2026-05-31,2026-05,May 2026,Sunday,31,True,Rapido,Transport,debit,16.23,-16.23,False,False,UPI,RAPIDO,UPI102253
+2026-05-31,2026-05,May 2026,Sunday,31,True,College Canteen,Food & Dining,debit,13.76,-13.76,False,True,UPI,college canteen upi,UPI102271
+2026-05-31,2026-05,May 2026,Sunday,31,True,Zomato,Food & Dining,debit,156.76,-156.76,False,True,UPI,ZOMATO LTD,UPI102479
+2026-05-31,2026-05,May 2026,Sunday,31,True,Flipkart,Shopping,debit,150.39,-150.39,False,True,UPI,Flipkart Internet,UPI102287
